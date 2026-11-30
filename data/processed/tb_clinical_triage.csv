@@ -1,0 +1,766 @@
+age,crp_mg_l,sex_female,cough,sputum_production,hemoptysis,chest_pain,dyspnea,malaise,fever,night_sweats,weight_loss,lymphadenopathy,tb_history,bcg_history,hiv_status,country,microbiology_category,smear_positive,chest_xray_abnormal,tb_status
+36.0,104.1,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,S+C+,1,0.0,1
+45.0,268.2,1,1,1.0,0,1.0,0.0,0.0,0,1,1,0.0,Yes,Yes,Positive,South Africa,NonTB,0,0.0,0
+24.0,115.0,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,S+C+,1,0.0,1
+42.0,236.8,0,1,1.0,0,1.0,0.0,0.0,1,1,1,0.0,No,Yes,Positive,South Africa,S+C+,1,1.0,1
+42.0,131.0,0,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,,1
+43.0,58.3,0,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Unknown,Positive,South Africa,S+C+,1,,1
+31.0,26.9,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,1.0,1
+40.0,91.9,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,No,Negative,South Africa,S+C+,1,1.0,1
+18.0,165.5,0,1,1.0,1,1.0,0.0,1.0,0,1,1,0.0,No,Unknown,Negative,South Africa,S+C+,1,,1
+35.0,72.8,1,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Positive,South Africa,S+C+,1,1.0,1
+51.0,3.2,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,NonTB,0,0.0,0
+39.0,106.3,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,S+C+,1,1.0,1
+43.0,215.3,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,Yes,Yes,Positive,South Africa,S+C+,1,1.0,1
+25.0,33.7,0,1,1.0,0,1.0,0.0,1.0,0,1,0,0.0,No,Unknown,Negative,South Africa,S+C+,1,,1
+54.0,94.0,0,1,1.0,1,1.0,0.0,1.0,1,1,0,0.0,Yes,Unknown,Negative,South Africa,S+C+,1,,1
+20.0,33.3,1,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,South Africa,S+C+,1,1.0,1
+60.0,66.0,0,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,Yes,No,Positive,South Africa,S+C+,1,,1
+63.0,75.0,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,Unknown,Negative,South Africa,S+C+,1,,1
+35.0,6.4,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,S+C+,1,1.0,1
+30.0,110.5,0,1,1.0,1,1.0,0.0,1.0,1,1,1,0.0,No,Unknown,Positive,South Africa,S+C+,1,,1
+42.0,202.7,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,1.0,1
+25.0,133.8,0,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,South Africa,S+C+,1,,1
+29.0,211.5,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,S+C+,1,1.0,1
+28.0,147.1,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,Unknown,Negative,South Africa,S+C+,1,,1
+42.0,303.2,0,1,1.0,1,1.0,1.0,1.0,0,1,1,0.0,No,Unknown,Positive,South Africa,S-C+,0,1.0,1
+35.0,170.3,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,Yes,Yes,Positive,South Africa,S+C+,1,1.0,1
+39.0,79.9,0,1,1.0,0,0.0,0.0,0.0,0,1,0,0.0,No,Unknown,Positive,South Africa,S+C+,1,,1
+22.0,52.2,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,South Africa,S+C+,1,,1
+27.0,83.3,0,1,1.0,0,1.0,0.0,0.0,0,1,1,0.0,No,Unknown,Negative,South Africa,S+C+,1,1.0,1
+22.0,8.9,0,1,1.0,0,0.0,0.0,1.0,0,1,1,0.0,No,Unknown,Negative,South Africa,S+C+,1,,1
+40.0,12.0,1,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,Yes,Yes,Positive,South Africa,S-C+,0,0.0,1
+24.0,11.3,0,1,1.0,0,0.0,0.0,0.0,0,1,0,0.0,Yes,Unknown,Negative,South Africa,S+C+,1,,1
+27.0,89.3,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,1.0,1
+37.0,142.1,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,,1
+30.0,47.3,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,S+C+,1,,1
+37.0,46.6,0,1,1.0,0,0.0,0.0,0.0,0,1,0,0.0,No,Yes,Positive,South Africa,S+C+,1,,1
+38.0,134.5,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,S+C+,1,1.0,1
+40.0,63.0,0,1,1.0,0,1.0,0.0,0.0,0,0,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,1.0,1
+31.0,132.3,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,1.0,1
+44.0,204.6,0,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Unknown,Positive,South Africa,S+C+,1,,1
+34.0,102.3,0,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,Yes,Yes,Positive,South Africa,S+C+,1,1.0,1
+28.0,140.5,0,1,1.0,0,1.0,0.0,0.0,0,1,0,0.0,Yes,Yes,Positive,South Africa,S+C+,1,,1
+42.0,130.4,0,1,1.0,1,1.0,1.0,1.0,0,1,0,0.0,No,Yes,Positive,South Africa,S-C+,0,,1
+39.0,187.7,1,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,Yes,Yes,Positive,South Africa,NonTB,0,,0
+28.0,46.8,1,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Positive,South Africa,S+C+,1,1.0,1
+33.0,230.6,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,1.0,1
+46.0,93.0,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Unknown,Negative,South Africa,S+C+,1,1.0,1
+39.0,115.0,1,1,1.0,0,0.0,0.0,0.0,1,1,1,0.0,No,No,Negative,South Africa,NonTB,0,1.0,0
+47.0,35.0,1,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,NonTB,0,,0
+21.0,58.2,0,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+34.0,89.0,1,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,NonTB,0,0.0,0
+27.0,167.4,0,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,1.0,1
+24.0,238.2,0,1,1.0,0,1.0,0.0,0.0,1,1,1,0.0,No,Unknown,Negative,South Africa,S+C+,1,1.0,1
+38.0,123.6,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Unknown,Positive,South Africa,S+C+,1,,1
+32.0,203.8,0,1,1.0,1,1.0,0.0,1.0,1,1,1,0.0,No,No,Positive,South Africa,S+C+,1,1.0,1
+25.0,132.3,1,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Positive,South Africa,S-C+,0,1.0,1
+64.0,16.7,0,1,1.0,0,0.0,1.0,1.0,0,0,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,,0
+40.0,92.2,0,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,Yes,No,Negative,South Africa,S+C+,1,,1
+27.0,6.7,1,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Yes,Positive,South Africa,S-C+,0,1.0,1
+46.0,1.8,1,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+40.0,4.5,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Unknown,Positive,South Africa,NonTB,0,1.0,0
+39.0,28.1,0,1,1.0,0,1.0,0.0,1.0,0,1,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,,0
+40.0,191.6,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,,0
+27.0,13.7,0,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,Yes,Yes,Negative,South Africa,S-C+,0,0.0,1
+31.0,59.3,1,1,1.0,1,1.0,0.0,1.0,1,1,1,0.0,Yes,No,Positive,South Africa,S-C+,0,1.0,1
+32.0,114.9,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,No,Positive,South Africa,S-C+,0,1.0,1
+32.0,88.1,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,Yes,Yes,Positive,South Africa,S-C+,0,,1
+40.0,106.7,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,Yes,Yes,Positive,South Africa,S-C+,0,1.0,1
+31.0,22.2,0,1,1.0,0,0.0,1.0,0.0,1,1,0,0.0,Yes,No,Positive,South Africa,NonTB,0,1.0,0
+39.0,63.0,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,No,Positive,South Africa,S-C+,0,1.0,1
+34.0,12.3,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,S-C+,0,1.0,1
+24.0,202.8,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,No,Positive,South Africa,NonTB,0,0.0,0
+41.0,9.1,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,S-C+,0,1.0,1
+58.0,3.2,1,1,1.0,0,1.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,South Africa,NonTB,0,0.0,0
+56.0,11.1,1,1,1.0,1,1.0,0.0,1.0,1,1,1,0.0,Yes,Unknown,Negative,South Africa,NonTB,0,0.0,0
+69.0,18.2,1,1,1.0,1,1.0,0.0,1.0,1,1,1,0.0,No,Unknown,Negative,South Africa,NonTB,0,1.0,0
+25.0,77.0,1,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,No,Yes,Positive,South Africa,S-C+,0,1.0,1
+43.0,7.4,1,1,1.0,0,1.0,0.0,1.0,0,1,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,0.0,0
+35.0,3.0,0,1,1.0,1,0.0,0.0,0.0,0,1,1,0.0,No,Unknown,Positive,South Africa,NonTB,0,0.0,0
+54.0,1.6,1,1,1.0,0,1.0,0.0,0.0,1,1,0,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+28.0,2.8,0,1,1.0,0,1.0,0.0,0.0,1,1,0,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+32.0,11.7,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,1.0,0
+34.0,13.6,1,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+55.0,8.0,1,1,1.0,0,1.0,0.0,0.0,1,1,0,0.0,No,Unknown,Positive,South Africa,NonTB,0,0.0,0
+41.0,6.6,1,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,0.0,0
+42.0,67.9,0,1,1.0,0,1.0,0.0,1.0,0,1,0,0.0,Yes,Unknown,Negative,South Africa,NonTB,0,1.0,0
+39.0,14.1,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Unknown,Positive,South Africa,NonTB,0,,0
+41.0,40.8,1,1,1.0,0,1.0,0.0,1.0,1,0,0,0.0,Yes,Yes,Positive,South Africa,NonTB,0,1.0,0
+69.0,54.2,0,1,1.0,0,0.0,0.0,0.0,1,1,0,0.0,No,Unknown,Negative,South Africa,NonTB,0,1.0,0
+48.0,19.3,1,1,1.0,1,1.0,0.0,1.0,1,1,1,0.0,No,Unknown,Positive,South Africa,NonTB,0,1.0,0
+42.0,3.9,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,No,Negative,South Africa,NonTB,0,0.0,0
+46.0,10.9,1,1,1.0,0,1.0,0.0,0.0,1,0,0,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+29.0,15.8,1,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,,0
+37.0,0.4,1,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,No,Unknown,Positive,South Africa,NonTB,0,1.0,0
+54.0,17.7,1,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Unknown,Negative,South Africa,NonTB,0,1.0,0
+27.0,2.6,1,1,1.0,0,0.0,0.0,0.0,1,1,0,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+52.0,34.7,1,1,1.0,0,1.0,0.0,0.0,1,1,0,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,1.0,0
+37.0,0.7,1,1,1.0,0,1.0,0.0,1.0,0,1,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,0.0,0
+27.0,1.0,1,1,1.0,0,1.0,0.0,0.0,1,1,1,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+32.0,13.1,0,1,1.0,1,1.0,0.0,1.0,1,1,0,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,0.0,0
+45.0,11.8,1,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+40.0,85.4,1,1,1.0,0,1.0,1.0,1.0,0,1,1,1.0,Yes,Yes,Positive,South Africa,S-C+,0,0.0,1
+46.0,2.0,1,1,1.0,0,1.0,0.0,1.0,0,1,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,1.0,0
+38.0,0.8,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,NonTB,0,0.0,0
+29.0,222.3,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,South Africa,NonTB,0,1.0,0
+35.0,0.3,1,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,Unknown,Positive,South Africa,NonTB,0,,0
+32.0,40.0,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,S-C+,0,1.0,1
+21.0,0.8,0,1,1.0,0,0.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,South Africa,NonTB,0,,0
+48.0,10.4,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,NonTB,0,0.0,0
+31.0,20.4,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,NonTB,0,1.0,0
+43.0,94.2,1,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,No,Positive,South Africa,S-C+,0,1.0,1
+30.0,3.1,0,1,1.0,0,0.0,1.0,0.0,1,1,0,0.0,No,Yes,Negative,South Africa,NonTB,0,0.0,0
+36.0,2.2,1,1,,0,,,,0,0,0,,No,,Negative,Georgia,S-C+,0,1.0,1
+48.0,215.9,1,1,,0,,,,1,1,1,,No,,Negative,Georgia,S+C+,1,1.0,1
+35.0,18.0,0,1,,1,,,,0,0,0,,No,,Unknown,Georgia,S-C+,0,1.0,1
+18.0,0.0,1,1,,0,,,,1,1,0,,No,,Unknown,Georgia,S-C+,0,0.0,1
+26.0,40.6,1,1,,0,,,,1,0,0,,No,,Negative,Georgia,S-C+,0,1.0,1
+40.0,1.3,0,1,,0,,,,0,0,1,,No,,Negative,Georgia,S-C+,0,1.0,1
+26.0,13.6,0,1,,0,,,,1,0,0,,No,,Negative,Georgia,S-C+,0,1.0,1
+75.0,61.7,0,1,,0,,,,1,0,0,,No,,Unknown,Georgia,S-C+,0,1.0,1
+79.0,208.9,1,1,,0,,,,1,1,1,,No,,Negative,Georgia,S+C+,1,1.0,1
+56.0,5.6,0,1,,1,,,,1,1,0,,No,,Unknown,Georgia,S+C+,1,1.0,1
+44.0,11.5,0,1,,0,,,,1,1,1,,Yes,,Unknown,Georgia,S+C+,1,1.0,1
+37.0,25.2,1,1,,0,,,,1,0,0,,No,,Negative,Georgia,S+C+,1,1.0,1
+54.0,26.1,0,1,,1,,,,1,1,0,,No,,Negative,Georgia,S+C+,1,1.0,1
+39.0,20.3,0,1,,0,,,,1,1,1,,No,,Negative,Georgia,S+C+,1,1.0,1
+31.0,69.1,1,1,,0,,,,1,1,1,,No,,Negative,Georgia,S+C+,1,1.0,1
+65.0,51.3,0,1,,0,,,,1,1,0,,No,,Negative,Georgia,S+C+,1,1.0,1
+55.0,46.4,0,1,,1,,,,0,1,1,,Yes,,Negative,Georgia,S+C+,1,1.0,1
+45.0,10.9,0,1,,0,,,,1,1,0,,No,,Negative,Georgia,S+C+,1,1.0,1
+53.0,60.6,0,1,,0,,,,1,1,0,,No,,Negative,Georgia,S+C+,1,1.0,1
+27.0,30.9,1,1,,0,,,,1,0,0,,No,,Negative,Georgia,S+C+,1,1.0,1
+32.0,35.1,0,1,,0,,,,1,1,0,,No,,Negative,Georgia,S+C+,1,1.0,1
+23.0,64.2,0,1,,0,,,,1,1,0,,No,,Negative,Georgia,S+C+,1,1.0,1
+52.0,84.1,0,1,,0,,,,1,1,1,,Yes,,Negative,Georgia,S+C+,1,1.0,1
+50.0,57.2,0,1,,0,,,,1,0,1,,No,,Negative,Georgia,S+C+,1,1.0,1
+42.0,12.2,0,1,,0,,,,1,1,1,,Yes,,Negative,Georgia,S+C+,1,1.0,1
+39.0,108.3,0,1,,0,,,,0,0,1,,No,,Negative,Georgia,S+C+,1,1.0,1
+21.0,87.0,0,1,,0,,,,0,1,1,,No,,Negative,Georgia,S+C+,1,1.0,1
+33.0,25.5,0,1,1.0,1,1.0,1.0,1.0,1,0,1,0.0,No,Unknown,Negative,Cambodia,NonTB,0,1.0,0
+56.0,105.4,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,Yes,No,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+38.0,67.2,0,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+60.0,33.8,0,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,Yes,Unknown,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+25.0,0.0,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Yes,Negative,Cambodia,NonTB_NonLTBI,0,0.0,0
+44.0,159.0,0,1,1.0,0,0.0,0.0,0.0,1,0,1,0.0,Yes,No,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+27.0,82.4,1,1,1.0,0,0.0,1.0,1.0,1,0,1,0.0,No,No,Negative,Cambodia,NonTB,0,1.0,0
+38.0,55.3,1,1,1.0,0,0.0,1.0,1.0,1,0,1,0.0,Yes,No,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+35.0,23.2,1,1,1.0,0,0.0,0.0,1.0,1,1,0,0.0,No,No,Negative,Cambodia,NonTB_NonLTBI,0,0.0,0
+25.0,0.0,1,1,1.0,0,0.0,1.0,1.0,0,0,1,0.0,No,Unknown,Negative,Cambodia,NonTB_NonLTBI,0,0.0,0
+33.0,18.2,1,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Cambodia,NonTB_NonLTBI,0,,0
+23.0,1.6,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,NonTB_NonLTBI,0,0.0,0
+88.0,21.4,1,1,1.0,1,0.0,1.0,1.0,0,0,1,0.0,No,No,Negative,Cambodia,NonTB,0,1.0,0
+47.0,7.4,1,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,NonTB_NonLTBI,0,0.0,0
+33.0,63.1,0,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,NonTB,0,0.0,0
+36.0,4.1,0,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,No,No,Positive,Vietnam,NonTB,0,1.0,0
+28.0,78.2,1,1,1.0,1,0.0,0.0,1.0,1,0,1,0.0,No,Yes,Positive,Vietnam,S-C+,0,1.0,1
+38.0,4.7,1,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,No,Yes,Positive,Vietnam,NonTB,0,0.0,0
+41.0,41.4,0,1,1.0,0,0.0,0.0,0.0,1,0,1,0.0,Yes,Yes,Positive,Vietnam,NonTB,0,0.0,0
+46.0,0.9,1,1,1.0,1,1.0,1.0,0.0,0,0,0,0.0,Yes,No,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+39.0,118.1,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,Yes,Yes,Positive,Vietnam,NonTB,0,1.0,0
+21.0,10.1,1,1,1.0,0,0.0,1.0,1.0,1,0,1,0.0,Yes,Unknown,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+31.0,1.7,0,1,1.0,1,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+32.0,1.7,0,1,1.0,0,0.0,0.0,0.0,1,1,0,0.0,No,Yes,Negative,South Africa,NonTB,0,0.0,0
+59.0,5.9,1,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,No,Positive,Vietnam,NonTB,0,0.0,0
+63.0,1.3,1,1,1.0,0,1.0,0.0,1.0,0,1,0,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+64.0,2.9,1,1,1.0,1,0.0,0.0,1.0,1,0,1,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+25.0,0.5,1,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+37.0,1.3,1,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,,0
+37.0,3.7,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,,0
+40.0,2.0,1,1,1.0,0,1.0,0.0,1.0,0,0,0,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+43.0,0.7,1,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+43.0,1.0,1,1,1.0,0,0.0,0.0,1.0,1,0,0,1.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+46.0,1.3,0,1,1.0,0,1.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+37.0,0.8,1,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,,0
+58.0,3.8,1,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,,0
+31.0,0.4,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,,0
+40.0,105.7,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,Yes,No,Positive,Vietnam,NonTB,0,1.0,0
+19.0,27.9,1,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+33.0,0.4,1,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+33.0,1.0,1,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,Yes,Yes,Negative,Peru,NonTB,0,,0
+55.0,25.9,0,1,1.0,0,1.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+39.0,0.9,1,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+40.0,3.0,1,1,1.0,1,1.0,0.0,1.0,0,0,1,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+31.0,0.0,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,No,Positive,Vietnam,S-C+,0,0.0,1
+64.0,5.5,1,1,1.0,0,0.0,1.0,1.0,1,0,1,0.0,No,No,Negative,Cambodia,NonTB_NonLTBI,0,1.0,0
+33.0,6.8,1,1,1.0,0,0.0,1.0,1.0,0,0,1,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+33.0,1.4,1,1,0.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+41.0,43.5,0,1,1.0,0,0.0,1.0,1.0,1,0,1,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+35.0,2.5,0,1,1.0,0,0.0,0.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+59.0,123.8,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+53.0,14.2,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+57.0,3.5,0,1,1.0,0,1.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,0.0,0
+73.0,78.9,0,1,1.0,0,1.0,1.0,0.0,1,1,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+47.0,29.6,1,1,1.0,1,0.0,1.0,1.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+32.0,4.9,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+51.0,0.7,1,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,No,Negative,Peru,NonTB,0,0.0,0
+33.0,1.2,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+38.0,2.8,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,Unknown,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+66.0,1.4,0,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+55.0,5.2,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+30.0,0.9,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+54.0,0.5,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,Yes,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+32.0,1.1,1,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+22.0,1.3,0,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Negative,Peru,NonTB,0,,0
+33.0,1.8,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+21.0,173.9,1,1,1.0,0,0.0,0.0,1.0,1,1,1,1.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+49.0,0.7,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,Yes,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+56.0,4.8,0,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+31.0,1.2,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+63.0,94.9,0,1,1.0,0,0.0,0.0,0.0,1,0,1,0.0,Yes,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+62.0,1.6,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,Yes,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+63.0,14.6,1,1,1.0,1,0.0,1.0,1.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+77.0,0.3,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+60.0,3.8,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+46.0,10.6,0,1,1.0,0,1.0,1.0,1.0,0,0,1,0.0,Yes,Yes,Negative,Peru,NonTB,0,1.0,0
+23.0,0.7,1,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+31.0,0.9,1,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+31.0,2.2,1,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+32.0,1.0,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+32.0,125.7,1,1,1.0,0,0.0,0.0,1.0,1,1,1,1.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+26.0,0.5,0,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+30.0,1.5,0,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+35.0,9.0,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+32.0,4.4,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+50.0,1.2,0,1,1.0,1,0.0,0.0,0.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+39.0,0.5,0,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,Yes,No,Positive,Vietnam,NonTB,0,0.0,0
+22.0,8.9,1,1,1.0,1,1.0,1.0,0.0,1,0,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+62.0,19.2,0,1,1.0,0,1.0,1.0,1.0,1,0,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+77.0,5.3,0,1,1.0,0,1.0,1.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+68.0,144.5,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB,0,1.0,0
+18.0,0.8,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+20.0,2.1,0,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+21.0,1.4,0,1,1.0,1,1.0,1.0,1.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+36.0,0.6,0,1,1.0,0,1.0,1.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+35.0,2.4,0,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+34.0,0.7,0,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+38.0,5.3,0,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,No,Positive,Vietnam,NonTB,0,0.0,0
+35.0,2.4,0,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,Yes,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+80.0,203.2,0,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+37.0,0.5,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+55.0,0.4,1,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,Yes,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+56.0,27.8,0,1,,0,,,,0,0,0,,No,,Unknown,Georgia,NonTB,0,1.0,0
+30.0,0.8,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+64.0,1.1,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+48.0,10.5,1,1,1.0,0,0.0,1.0,1.0,1,1,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+19.0,2.8,0,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+24.0,0.8,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+26.0,0.6,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+48.0,6.5,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+31.0,7.8,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,S-C+,0,1.0,1
+35.0,6.0,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+25.0,9.4,0,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+56.0,0.8,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,,0
+60.0,2.1,0,1,1.0,0,1.0,1.0,1.0,0,0,1,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+22.0,260.4,1,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+42.0,1.0,0,1,1.0,0,0.0,0.0,0.0,1,1,1,0.0,Yes,Yes,Negative,Peru,NonTB,0,0.0,0
+30.0,4.8,0,1,1.0,0,1.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+32.0,6.0,1,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+38.0,0.5,1,1,1.0,1,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+30.0,4.1,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+35.0,5.5,1,1,1.0,0,1.0,1.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+36.0,32.8,1,1,1.0,0,1.0,1.0,1.0,1,0,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+42.0,0.2,1,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+41.0,1.3,0,1,1.0,1,1.0,1.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+33.0,2.1,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+28.0,3.3,1,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+63.0,0.7,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+57.0,4.9,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+30.0,0.9,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,Yes,Yes,Negative,Peru,NonTB,0,,0
+58.0,0.7,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,0.0,0
+73.0,1.6,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+74.0,2.4,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB,0,1.0,0
+26.0,22.0,0,1,1.0,1,0.0,0.0,0.0,0,0,0,0.0,Yes,Yes,Negative,Vietnam,NonTB,0,1.0,0
+60.0,4.5,1,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+49.0,56.2,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+45.0,9.3,0,1,1.0,0,1.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+65.0,4.3,0,1,1.0,0,0.0,1.0,1.0,1,1,0,0.0,Yes,Unknown,Negative,Vietnam,NonTB,0,1.0,0
+69.0,49.8,0,1,1.0,1,1.0,0.0,1.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+53.0,32.6,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+50.0,110.8,1,1,1.0,0,0.0,0.0,1.0,1,1,0,0.0,Yes,Unknown,Positive,Vietnam,NonTB_NonLTBI,0,1.0,0
+46.0,1.9,1,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+52.0,6.7,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,Yes,Yes,Negative,Vietnam,NonTB,0,1.0,0
+70.0,19.4,1,1,1.0,0,0.0,1.0,1.0,1,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+79.0,2.7,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB,0,1.0,0
+34.0,4.7,1,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,No,Unknown,Positive,Vietnam,NonTB_NonLTBI,0,1.0,0
+45.0,0.4,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+64.0,17.2,1,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,Yes,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+64.0,43.2,1,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,Yes,Yes,Negative,Vietnam,NonTB,0,1.0,0
+54.0,41.2,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+76.0,2.0,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB,0,1.0,0
+46.0,31.6,0,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+64.0,42.8,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+59.0,7.2,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+62.0,1.5,1,1,1.0,0,1.0,1.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+72.0,12.6,1,1,1.0,1,1.0,0.0,1.0,1,0,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+77.0,0.5,0,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB,0,1.0,0
+36.0,53.8,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+56.0,0.3,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,0.0,0
+59.0,10.0,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+82.0,9.6,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,Yes,Yes,Negative,Vietnam,NonTB,0,1.0,0
+56.0,0.4,0,1,1.0,0,1.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+64.0,19.5,0,1,1.0,0,1.0,1.0,0.0,1,0,1,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+65.0,1.6,0,1,1.0,0,0.0,1.0,0.0,0,1,1,0.0,No,No,Negative,Vietnam,NonTB,0,0.0,0
+54.0,2.4,1,1,1.0,0,1.0,1.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+56.0,1.0,1,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,Yes,Unknown,Negative,Vietnam,NonTB,0,1.0,0
+80.0,4.1,0,1,1.0,0,1.0,1.0,1.0,0,1,0,0.0,Yes,Yes,Negative,Vietnam,NonTB,0,1.0,0
+41.0,4.1,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+25.0,5.7,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+24.0,2.3,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+62.0,0.7,0,1,1.0,1,1.0,1.0,0.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB,0,1.0,0
+32.0,31.2,0,1,,0,,,,1,1,1,,No,,Unknown,Georgia,NonTB,0,1.0,0
+68.0,1.1,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB,0,1.0,0
+34.0,58.5,1,0,1.0,0,0.0,0.0,1.0,0,0,0,0.0,Yes,No,Positive,Vietnam,NonTB,0,1.0,0
+36.0,133.9,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+60.0,1.1,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+65.0,22.2,1,1,,0,,,,1,1,1,,No,,Unknown,Georgia,NonTB,0,0.0,0
+75.0,1.3,1,1,1.0,1,0.0,1.0,1.0,0,0,1,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+20.0,1.8,1,1,,0,,,,0,0,0,,No,,Unknown,Georgia,NonTB,0,0.0,0
+28.0,39.2,1,1,1.0,0,0.0,0.0,1.0,1,1,1,1.0,No,Yes,Positive,Vietnam,S-C+,0,0.0,1
+53.0,5.6,1,1,,0,,,,1,0,0,,Yes,,Unknown,Georgia,NonTB,0,0.0,0
+65.0,6.0,0,1,,0,,,,0,0,0,,No,,Unknown,Georgia,NonTB,0,0.0,0
+36.0,6.7,0,1,,0,,,,1,1,0,,No,,Unknown,Georgia,NonTB,0,0.0,0
+26.0,0.8,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+34.0,30.6,0,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,Yes,Yes,Positive,Vietnam,S-C+,0,1.0,1
+22.0,96.2,0,1,1.0,1,1.0,1.0,1.0,1,0,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,1.0,0
+38.0,77.5,0,1,,0,,,,1,1,1,,Yes,,Unknown,Georgia,NonTB,0,,0
+64.0,5.2,1,1,,0,,,,1,1,0,,No,,Unknown,Georgia,NonTB,0,0.0,0
+54.0,11.3,0,1,,0,,,,0,0,0,,Yes,,Unknown,Georgia,NonTB,0,1.0,0
+43.0,15.5,0,1,,0,,,,1,1,1,,Yes,,Unknown,Georgia,NonTB,0,0.0,0
+47.0,11.9,0,1,1.0,0,1.0,1.0,0.0,0,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+45.0,5.5,0,1,,0,,,,1,0,0,,Yes,,Unknown,Georgia,NonTB,0,1.0,0
+27.0,4.8,0,1,,0,,,,0,1,1,,Yes,,Unknown,Georgia,NonTB,0,1.0,0
+37.0,0.3,0,1,,0,,,,1,1,0,,No,,Unknown,Georgia,NonTB,0,1.0,0
+38.0,7.6,0,1,,0,,,,0,0,0,,Yes,,Unknown,Georgia,NonTB,0,0.0,0
+40.0,0.5,0,1,,0,,,,1,1,1,,Yes,,Unknown,Georgia,NonTB,0,0.0,0
+26.0,4.7,0,1,,1,,,,1,1,0,,No,,Negative,Georgia,NonTB,0,1.0,0
+53.0,148.4,0,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+24.0,0.5,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+69.0,5.0,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+25.0,28.8,1,1,1.0,0,0.0,0.0,1.0,0,1,1,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+63.0,9.5,0,1,1.0,1,1.0,1.0,1.0,1,1,0,0.0,No,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+30.0,26.0,1,1,1.0,0,1.0,0.0,1.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+60.0,7.6,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+59.0,234.4,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,Yes,No,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+26.0,0.3,1,1,1.0,0,1.0,0.0,1.0,0,0,1,1.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+46.0,1.0,1,1,0.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Unknown,Peru,NonTB_NonLTBI,0,,0
+37.0,8.6,1,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+28.0,2.6,1,1,1.0,0,1.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+54.0,8.5,1,1,1.0,0,1.0,1.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+18.0,0.4,1,1,1.0,0,1.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+63.0,34.4,1,1,1.0,0,0.0,1.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+26.0,42.3,0,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,Yes,No,Negative,Peru,S-C+,0,1.0,1
+48.0,133.7,0,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,Unknown,Negative,Peru,S+C+,1,1.0,1
+21.0,1.3,0,1,1.0,0,1.0,0.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+21.0,188.3,1,1,1.0,0,1.0,1.0,1.0,0,1,1,1.0,No,No,Negative,Peru,S+C+,1,,1
+20.0,129.8,0,1,0.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+19.0,19.5,0,1,1.0,1,1.0,0.0,0.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+34.0,3.8,1,1,1.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+38.0,0.3,1,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+21.0,119.6,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Yes,Negative,Peru,S+C+,1,1.0,1
+18.0,62.2,0,1,1.0,0,1.0,0.0,0.0,0,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+22.0,1.4,1,1,1.0,0,0.0,0.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+65.0,7.9,1,1,1.0,0,1.0,1.0,1.0,0,0,1,0.0,Yes,No,Negative,Peru,NonTB,0,1.0,0
+25.0,0.9,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+76.0,36.0,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+76.0,51.5,0,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+19.0,76.7,0,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,Yes,Unknown,Negative,Peru,S+C+,1,,1
+23.0,4.2,1,1,1.0,0,0.0,1.0,0.0,1,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+58.0,3.7,1,1,1.0,1,1.0,1.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+21.0,0.7,0,1,1.0,1,1.0,1.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+24.0,6.2,0,1,1.0,0,1.0,0.0,1.0,0,1,1,0.0,No,Unknown,Negative,Peru,S-C+,0,1.0,1
+27.0,104.1,1,1,1.0,0,0.0,1.0,0.0,0,1,1,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+26.0,27.9,0,1,1.0,1,1.0,1.0,0.0,1,0,1,0.0,No,Yes,Negative,Peru,S-C+,0,0.0,1
+20.0,18.0,0,1,1.0,1,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+21.0,2.4,1,1,1.0,0,1.0,1.0,0.0,1,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+42.0,3.9,1,1,1.0,1,1.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+56.0,0.5,0,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,No,Unknown,Peru,NonTB_NonLTBI,0,0.0,0
+45.0,90.0,0,1,1.0,1,1.0,1.0,1.0,1,1,1,1.0,Yes,Unknown,Positive,Peru,S+C+,1,1.0,1
+18.0,24.3,1,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,No,Negative,Peru,S-C+,0,,1
+21.0,0.4,0,1,1.0,0,0.0,1.0,1.0,0,1,0,0.0,Yes,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+19.0,0.0,0,1,0.0,0,1.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+46.0,2.2,1,1,1.0,0,1.0,1.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+45.0,5.6,1,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+47.0,0.4,1,1,0.0,1,1.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+38.0,31.9,0,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,Unknown,Positive,Peru,S+C+,1,1.0,1
+34.0,1.8,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+27.0,0.7,0,1,1.0,0,0.0,0.0,1.0,1,1,0,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+22.0,75.5,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Unknown,Negative,Peru,S-C+,0,0.0,1
+36.0,1.1,1,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,No,Unknown,Peru,NonTB_NonLTBI,0,0.0,0
+28.0,23.3,0,1,1.0,0,0.0,0.0,1.0,1,0,1,1.0,No,Yes,Positive,Vietnam,NonTB,0,0.0,0
+62.0,16.0,1,1,1.0,0,1.0,0.0,0.0,0,0,1,1.0,No,No,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+39.0,13.5,1,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+26.0,1.6,1,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+52.0,1.7,1,1,1.0,1,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+32.0,5.7,1,1,1.0,0,0.0,1.0,1.0,1,0,1,0.0,No,No,Positive,Vietnam,NonTB,0,1.0,0
+24.0,285.9,1,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,No,Unknown,Negative,Peru,S+C+,1,1.0,1
+40.0,113.9,1,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Negative,Peru,S+C+,1,,1
+25.0,2.4,0,1,0.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Peru,NonTB,0,1.0,0
+30.0,1.3,1,1,0.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Peru,NonTB,0,,0
+39.0,1.6,0,0,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+27.0,24.6,0,1,0.0,0,0.0,0.0,1.0,0,0,0,0.0,Yes,No,Positive,Peru,NonTB,0,0.0,0
+23.0,2.5,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+58.0,2.1,0,1,0.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+29.0,20.5,0,0,1.0,1,1.0,1.0,1.0,1,1,1,1.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+30.0,43.1,0,0,0.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Unknown,Positive,Peru,NonTB,0,0.0,0
+20.0,26.5,0,1,1.0,0,1.0,1.0,1.0,0,0,0,1.0,No,Yes,Positive,Peru,NonTB,0,,0
+44.0,158.2,1,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,Yes,Yes,Positive,Peru,NonTB,0,0.0,0
+47.0,2.2,1,1,1.0,0,0.0,1.0,1.0,0,1,0,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+33.0,1.1,0,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,No,Yes,Positive,Vietnam,NonTB,0,0.0,0
+33.0,9.9,0,1,1.0,0,1.0,1.0,1.0,1,0,0,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+29.0,1.7,1,1,1.0,0,1.0,0.0,1.0,0,1,1,0.0,Yes,Yes,Positive,Peru,NonTB,0,0.0,0
+32.0,2.7,0,1,0.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+40.0,2.7,0,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,Yes,Yes,Positive,Peru,NonTB,0,,0
+33.0,35.1,0,1,1.0,0,1.0,1.0,0.0,1,1,1,0.0,Yes,Yes,Positive,Peru,NonTB,0,0.0,0
+54.0,1.7,0,1,1.0,0,1.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+28.0,1.7,0,0,0.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+29.0,9.5,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+38.0,5.0,0,0,0.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+21.0,1.5,0,0,0.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Positive,Peru,S-C+,0,1.0,1
+35.0,0.4,1,0,0.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+32.0,14.5,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+58.0,5.8,1,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Peru,NonTB,0,,0
+58.0,1.2,1,0,0.0,0,0.0,0.0,0.0,0,0,0,0.0,Unknown,Yes,Positive,Peru,NonTB,0,0.0,0
+38.0,19.3,0,1,1.0,0,0.0,0.0,1.0,1,0,0,1.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+55.0,1.0,0,1,1.0,0,0.0,0.0,0.0,0,1,1,0.0,Yes,No,Negative,South Africa,NonTB,0,1.0,0
+56.0,28.2,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+40.0,27.8,0,0,0.0,0,0.0,1.0,1.0,0,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+31.0,69.4,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,No,Positive,Vietnam,NonTB,0,1.0,0
+28.0,3.3,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,No,Positive,Vietnam,NonTB,0,1.0,0
+48.0,35.8,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,NonTB,0,1.0,0
+39.0,1.7,0,1,0.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+33.0,0.6,1,1,1.0,0,1.0,1.0,0.0,0,0,0,0.0,No,No,Positive,Vietnam,NonTB,0,1.0,0
+33.0,43.5,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+29.0,86.7,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+31.0,1.2,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,Yes,No,Positive,Vietnam,NonTB,0,1.0,0
+30.0,0.9,1,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,No,Positive,Vietnam,NonTB,0,0.0,0
+35.0,16.2,1,1,1.0,0,1.0,1.0,1.0,1,0,0,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,1.0,0
+41.0,1.3,1,1,1.0,0,0.0,1.0,0.0,0,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+31.0,1.1,0,1,1.0,0,1.0,0.0,0.0,1,1,1,0.0,No,No,Negative,South Africa,NonTB,0,1.0,0
+32.0,4.9,0,1,1.0,0,0.0,0.0,1.0,1,1,0,0.0,Yes,No,Positive,South Africa,NonTB,0,1.0,0
+35.0,80.4,0,1,1.0,0,1.0,1.0,0.0,1,1,1,0.0,Yes,Unknown,Positive,South Africa,NonTB,0,1.0,0
+49.0,0.8,1,1,1.0,0,1.0,0.0,1.0,0,1,0,0.0,Unknown,No,Negative,Peru,NonTB,0,0.0,0
+25.0,0.9,1,1,1.0,0,0.0,0.0,1.0,0,1,1,0.0,No,No,Negative,South Africa,NonTB,0,0.0,0
+50.0,0.5,1,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,Yes,Unknown,Negative,Peru,NonTB,0,0.0,0
+33.0,4.9,0,1,0.0,0,0.0,0.0,1.0,0,0,1,0.0,No,No,Positive,Peru,NonTB,0,0.0,0
+52.0,4.4,0,0,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+31.0,1.3,1,1,1.0,1,1.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+33.0,19.5,0,1,1.0,0,1.0,0.0,0.0,1,1,0,0.0,Yes,No,Positive,South Africa,NonTB,0,1.0,0
+50.0,1.4,0,1,1.0,0,1.0,0.0,0.0,1,0,1,0.0,Yes,Yes,Negative,South Africa,NonTB,0,0.0,0
+24.0,1.6,0,1,1.0,0,1.0,1.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+24.0,0.7,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,Yes,Negative,Peru,NonTB,0,0.0,0
+47.0,25.9,0,1,1.0,0,1.0,0.0,0.0,0,0,1,0.0,Yes,Unknown,Negative,Peru,NonTB_NonLTBI,0,1.0,0
+27.0,1.7,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,South Africa,NonTB,0,0.0,0
+35.0,14.9,1,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,No,Unknown,Negative,Peru,NonTB_NonLTBI,0,0.0,0
+76.0,4.5,0,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,Unknown,Negative,Peru,NonTB,0,1.0,0
+34.0,1.8,0,1,1.0,0,1.0,0.0,0.0,0,1,1,0.0,No,Unknown,Negative,South Africa,NonTB,0,0.0,0
+30.0,112.2,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,No,Negative,South Africa,NonTB,0,0.0,0
+31.0,4.0,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,No,Negative,South Africa,NonTB,0,0.0,0
+43.0,5.9,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,South Africa,NonTB,0,0.0,0
+46.0,21.8,1,1,1.0,1,1.0,1.0,1.0,1,0,0,1.0,Yes,Unknown,Negative,Peru,NonTB,0,1.0,0
+59.0,1.7,1,1,1.0,0,0.0,0.0,1.0,0,1,1,0.0,No,Yes,Negative,South Africa,NonTB,0,0.0,0
+52.0,32.3,0,1,1.0,0,0.0,0.0,0.0,1,1,1,0.0,No,Yes,Negative,South Africa,NonTB,0,1.0,0
+19.0,1.9,0,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,NonTB_NonLTBI,0,,0
+27.0,230.6,0,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,South Africa,NonTB,0,1.0,0
+51.0,0.5,1,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+20.0,0.3,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Peru,NonTB_NonLTBI,0,,0
+34.0,4.0,0,1,1.0,0,1.0,1.0,1.0,1,1,0,1.0,No,Unknown,Negative,Peru,NonTB_NonLTBI,0,,0
+37.0,8.8,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,No,Positive,South Africa,NonTB,0,1.0,0
+39.0,18.6,0,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,NonTB,0,1.0,0
+33.0,2.6,1,1,0.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+26.0,20.5,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,NonTB,0,,0
+24.0,0.9,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,,0
+36.0,19.1,1,1,1.0,0,0.0,1.0,1.0,0,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+41.0,1.0,0,0,0.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Yes,Positive,Peru,NonTB,0,0.0,0
+33.0,54.3,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,NonTB,0,,0
+71.0,1.2,0,1,,0,,,,0,0,1,,Yes,,Unknown,Georgia,S-C+,0,1.0,1
+85.0,10.6,1,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+28.0,67.8,1,1,1.0,1,0.0,0.0,0.0,1,0,0,0.0,No,Unknown,Negative,Cambodia,S+C+,1,1.0,1
+47.0,20.5,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+65.0,37.7,1,1,0.0,0,0.0,0.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+65.0,6.2,0,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,Yes,No,Negative,Cambodia,S-C+,0,1.0,1
+72.0,182.5,0,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,No,Negative,Cambodia,S-C+,0,1.0,1
+27.0,20.7,1,1,1.0,0,0.0,0.0,1.0,1,0,1,1.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+28.0,118.1,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,Unknown,Negative,Cambodia,S-C+,0,1.0,1
+34.0,40.0,0,1,1.0,0,0.0,0.0,1.0,1,1,1,1.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+53.0,25.8,0,1,1.0,0,0.0,1.0,1.0,1,0,0,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+39.0,32.7,0,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,No,Yes,Positive,Vietnam,S-C+,0,1.0,1
+45.0,0.4,1,1,,0,,,,1,1,0,,No,,Negative,Georgia,S-C+,0,1.0,1
+69.0,90.9,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Cambodia,S-C+,0,1.0,1
+70.0,20.8,0,1,1.0,0,0.0,1.0,1.0,1,1,0,0.0,No,Unknown,Negative,Cambodia,S-C+,0,1.0,1
+34.0,22.5,1,1,1.0,1,1.0,0.0,1.0,1,0,1,1.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+48.0,5.9,0,1,1.0,1,0.0,0.0,0.0,0,0,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+37.0,55.6,0,1,,1,,,,1,1,1,,No,,Negative,Georgia,S-C+,0,1.0,1
+,54.9,0,1,1.0,1,0.0,0.0,0.0,1,1,0,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+35.0,5.6,1,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+17.0,13.1,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Unknown,Negative,Cambodia,S+C+,1,1.0,1
+35.0,29.4,0,1,1.0,0,0.0,0.0,0.0,1,1,0,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+34.0,143.3,0,1,1.0,1,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+32.0,4.7,0,1,1.0,0,0.0,0.0,0.0,0,1,0,0.0,No,No,Negative,Cambodia,S-C+,0,1.0,1
+67.0,132.4,0,1,1.0,0,1.0,1.0,0.0,1,0,1,0.0,No,No,Negative,Cambodia,S-C+,0,1.0,1
+83.0,176.2,0,1,1.0,0,1.0,1.0,1.0,1,0,0,0.0,Unknown,Unknown,Negative,Cambodia,S+C+,1,1.0,1
+33.0,52.6,0,1,1.0,0,1.0,0.0,1.0,1,0,0,0.0,Yes,Yes,Positive,Vietnam,S+C+,1,0.0,1
+24.0,93.0,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Cambodia,S+C+,1,1.0,1
+26.0,7.7,1,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+38.0,212.1,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+37.0,3.0,0,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+50.0,52.2,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Unknown,Unknown,Negative,Cambodia,S+C+,1,1.0,1
+24.0,148.0,0,1,1.0,0,0.0,0.0,1.0,1,1,1,1.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+34.0,213.2,0,1,1.0,0,0.0,0.0,1.0,1,0,1,1.0,No,Yes,Positive,Vietnam,S+C+,1,0.0,1
+29.0,276.7,0,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+25.0,198.4,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+71.0,39.2,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,Unknown,Unknown,Negative,Cambodia,S+C+,1,1.0,1
+17.0,83.2,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Unknown,Negative,Cambodia,S+C+,1,1.0,1
+32.0,108.8,0,1,1.0,0,0.0,0.0,1.0,1,1,1,1.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+67.0,21.4,1,1,1.0,1,1.0,0.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+36.0,51.9,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,No,Negative,Cambodia,S+C+,1,1.0,1
+32.0,116.4,1,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+18.0,58.7,0,1,1.0,1,0.0,0.0,1.0,1,1,1,0.0,No,Unknown,Negative,Cambodia,S+C+,1,1.0,1
+36.0,119.7,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+37.0,3.1,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,Yes,No,Negative,Peru,S-C+,0,1.0,1
+24.0,1.4,0,1,0.0,0,0.0,1.0,1.0,0,0,0,0.0,No,Yes,Positive,Peru,S-C+,0,,1
+33.0,74.7,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+43.0,211.0,0,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,Yes,Yes,Positive,Peru,S+C+,1,1.0,1
+31.0,34.4,1,1,1.0,1,0.0,1.0,0.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+54.0,78.8,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S-C+,0,,1
+33.0,25.3,1,1,1.0,1,0.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Cambodia,S-C+,0,1.0,1
+61.0,3.1,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,No,Negative,Cambodia,S-C+,0,1.0,1
+19.0,27.6,0,1,1.0,0,0.0,0.0,1.0,0,1,0,0.0,No,No,Negative,Peru,S-C+,0,1.0,1
+20.0,137.2,0,1,1.0,0,1.0,1.0,0.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+20.0,9.1,1,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,Yes,Yes,Negative,Peru,S-C+,0,1.0,1
+40.0,89.6,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,S+C+,1,,1
+32.0,29.3,0,1,1.0,0,1.0,1.0,0.0,0,1,1,0.0,No,Yes,Positive,Peru,S+C+,1,1.0,1
+35.0,113.6,0,0,1.0,0,1.0,0.0,1.0,0,1,1,0.0,No,Yes,Positive,Peru,S+C+,1,1.0,1
+19.0,49.7,0,1,1.0,1,1.0,0.0,1.0,0,0,1,0.0,No,Unknown,Negative,Peru,S+C+,1,1.0,1
+53.0,13.8,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Unknown,Negative,Cambodia,S-C+,0,1.0,1
+41.0,19.3,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+20.0,85.0,1,1,1.0,1,1.0,0.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+26.0,0.3,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+20.0,63.2,0,1,1.0,0,1.0,0.0,0.0,0,1,1,0.0,No,No,Negative,Peru,S-C+,0,1.0,1
+21.0,6.1,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+32.0,264.5,0,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Positive,Peru,S+C+,1,1.0,1
+34.0,1.4,0,1,1.0,1,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+28.0,44.1,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,S-C+,0,1.0,1
+23.0,137.4,1,1,1.0,0,1.0,0.0,0.0,0,0,1,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+46.0,92.8,0,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,Yes,Yes,Negative,Peru,S+C+,1,1.0,1
+23.0,37.4,1,1,1.0,1,0.0,0.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+26.0,40.0,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+30.0,241.9,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,S+C+,1,1.0,1
+23.0,44.5,0,1,1.0,1,1.0,1.0,0.0,0,0,1,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+24.0,21.3,1,1,1.0,1,1.0,0.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+60.0,35.9,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,Yes,Yes,Negative,Peru,S+C+,1,1.0,1
+53.0,36.7,1,1,1.0,1,0.0,1.0,0.0,0,0,1,0.0,No,No,Positive,Peru,S+C+,1,1.0,1
+21.0,111.6,0,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+41.0,58.5,1,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Unknown,Positive,Peru,S+C+,1,,1
+19.0,157.5,0,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+28.0,116.2,0,1,1.0,1,0.0,0.0,1.0,1,1,0,0.0,Yes,Yes,Negative,Peru,S+C+,1,,1
+44.0,32.7,1,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+28.0,53.2,1,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,Yes,Yes,Negative,Peru,S+C+,1,1.0,1
+19.0,74.1,1,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Peru,S+C+,1,1.0,1
+52.0,126.8,0,1,1.0,1,1.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+23.0,153.6,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+24.0,56.9,0,1,1.0,1,1.0,1.0,1.0,1,1,1,1.0,No,Unknown,Negative,Peru,S+C+,1,,1
+25.0,49.8,0,1,1.0,0,1.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Peru,S+C+,1,1.0,1
+54.0,18.2,0,1,1.0,1,1.0,0.0,0.0,1,1,0,0.0,Yes,No,Negative,Peru,S+C+,1,1.0,1
+34.0,0.3,0,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+37.0,37.3,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Negative,Peru,S+C+,1,1.0,1
+27.0,49.2,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+38.0,33.8,0,1,1.0,0,1.0,0.0,1.0,1,0,0,1.0,No,No,Positive,Vietnam,S-C+,0,1.0,1
+26.0,16.5,0,1,1.0,1,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+30.0,31.0,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+22.0,57.0,1,1,1.0,1,1.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+21.0,153.7,0,1,1.0,1,0.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+23.0,109.0,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+24.0,83.5,0,1,1.0,0,0.0,0.0,1.0,1,1,0,0.0,Yes,Yes,Positive,Peru,S+C+,1,1.0,1
+32.0,60.4,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,Yes,Yes,Positive,Peru,S+C+,1,1.0,1
+24.0,119.4,0,1,1.0,1,1.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+29.0,36.6,0,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,Yes,Yes,Negative,Peru,S+C+,1,,1
+20.0,49.7,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Peru,S-C+,0,1.0,1
+24.0,64.6,1,1,1.0,1,1.0,0.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+20.0,109.0,0,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+49.0,101.5,0,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+34.0,48.3,0,1,1.0,1,1.0,1.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+31.0,56.7,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,S+C+,1,1.0,1
+20.0,133.1,1,1,1.0,1,1.0,1.0,1.0,1,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+33.0,156.1,1,1,0.0,0,0.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+25.0,47.1,0,1,1.0,0,1.0,0.0,1.0,0,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+46.0,69.4,0,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,No,Negative,Peru,S+C+,1,1.0,1
+52.0,1.2,1,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,No,Negative,Peru,S+C+,1,1.0,1
+49.0,118.5,0,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,Yes,Yes,Negative,Peru,S+C+,1,1.0,1
+43.0,63.5,0,1,1.0,0,0.0,1.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+28.0,141.7,1,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+28.0,102.3,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+41.0,150.1,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+19.0,1.2,0,1,1.0,0,1.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+46.0,1.9,0,1,1.0,1,1.0,1.0,1.0,0,1,1,1.0,No,No,Negative,Peru,S+C+,1,,1
+18.0,86.0,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+33.0,49.3,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+38.0,10.8,1,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,Yes,Yes,Positive,Peru,S+C+,1,1.0,1
+40.0,49.1,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Peru,S+C+,1,1.0,1
+23.0,61.9,0,1,1.0,0,1.0,1.0,1.0,0,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+18.0,50.7,0,1,1.0,1,1.0,1.0,1.0,1,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+33.0,38.9,0,1,1.0,1,1.0,0.0,0.0,1,0,0,0.0,Yes,Yes,Negative,Peru,S+C+,1,1.0,1
+18.0,91.9,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Peru,S+C+,1,1.0,1
+60.0,74.4,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+48.0,27.1,0,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,No,Unknown,Negative,Peru,S-C+,0,1.0,1
+18.0,116.1,1,1,1.0,0,1.0,1.0,1.0,0,1,1,0.0,No,No,Negative,Peru,S+C+,1,1.0,1
+23.0,63.2,0,1,0.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Yes,Positive,Peru,S+C+,1,0.0,1
+41.0,104.1,0,1,1.0,1,0.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+47.0,67.1,0,1,1.0,1,1.0,0.0,1.0,0,1,1,0.0,Yes,Yes,Negative,Peru,S+C+,1,1.0,1
+30.0,93.3,0,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Positive,Peru,S+C+,1,1.0,1
+67.0,242.3,0,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,No,No,Negative,Peru,S+C+,1,1.0,1
+43.0,145.8,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,No,Unknown,Negative,Peru,S+C+,1,,1
+43.0,119.4,0,1,1.0,1,0.0,1.0,1.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+19.0,58.7,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,,1
+30.0,118.6,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Positive,Peru,S+C+,1,1.0,1
+20.0,0.9,0,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,Unknown,Negative,Vietnam,S-C+,0,1.0,1
+50.0,14.3,0,1,1.0,0,1.0,0.0,1.0,1,0,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+35.0,89.4,0,1,1.0,1,0.0,1.0,0.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,S+C+,1,,1
+36.0,0.0,1,1,1.0,1,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+24.0,0.4,1,1,0.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+36.0,0.6,0,1,1.0,0,1.0,1.0,0.0,1,0,0,0.0,No,Unknown,Negative,Vietnam,S-C+,0,1.0,1
+49.0,103.0,0,1,1.0,0,0.0,0.0,1.0,1,1,0,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+26.0,16.5,0,1,0.0,1,1.0,1.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,S-C+,0,1.0,1
+29.0,6.1,0,1,1.0,1,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+49.0,14.6,0,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+44.0,14.4,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+30.0,3.3,0,1,1.0,1,0.0,0.0,0.0,0,1,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+37.0,51.8,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Positive,Vietnam,S-C+,0,1.0,1
+79.0,11.0,0,1,1.0,0,0.0,0.0,0.0,0,1,1,0.0,Yes,No,Negative,Vietnam,S+C+,1,1.0,1
+39.0,6.0,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+52.0,5.9,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+44.0,1.5,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+49.0,0.2,0,1,1.0,0,1.0,1.0,1.0,0,0,1,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+46.0,3.0,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+33.0,37.0,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+25.0,20.4,1,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+31.0,2.2,0,1,1.0,1,1.0,1.0,0.0,0,1,0,0.0,No,No,Negative,Vietnam,S-C+,0,1.0,1
+31.0,7.2,0,1,1.0,1,0.0,0.0,0.0,1,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+20.0,12.9,1,1,1.0,1,0.0,1.0,1.0,0,1,1,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+25.0,88.7,0,1,1.0,1,0.0,0.0,1.0,0,0,1,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+20.0,4.1,1,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+43.0,2.2,0,1,1.0,0,0.0,0.0,1.0,0,1,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+39.0,40.0,0,1,1.0,0,1.0,0.0,1.0,1,0,0,0.0,No,Unknown,Positive,Vietnam,S-C+,0,1.0,1
+36.0,12.6,0,1,0.0,1,0.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+44.0,0.9,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+25.0,9.2,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+36.0,131.3,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+41.0,26.4,0,1,1.0,0,1.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+53.0,15.7,1,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+26.0,49.6,1,1,1.0,1,0.0,0.0,0.0,1,0,1,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+23.0,8.6,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,No,Negative,Vietnam,S-C+,0,1.0,1
+51.0,2.0,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+25.0,56.2,0,1,1.0,0,0.0,0.0,0.0,0,0,0,1.0,No,Unknown,Positive,Vietnam,S+C+,1,1.0,1
+46.0,34.5,0,1,1.0,0,1.0,1.0,0.0,0,1,1,0.0,Yes,Yes,Negative,Vietnam,S+C+,1,1.0,1
+38.0,0.7,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+45.0,9.1,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+28.0,22.8,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+27.0,1.5,0,1,1.0,0,0.0,0.0,0.0,0,1,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+56.0,8.4,0,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+30.0,82.5,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+28.0,93.8,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+42.0,1.3,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+21.0,76.1,0,1,0.0,0,1.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+25.0,2.5,1,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+62.0,1.9,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,Yes,No,Negative,Vietnam,S+C+,1,1.0,1
+42.0,53.1,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,S-C+,0,1.0,1
+37.0,3.4,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+22.0,24.5,0,1,1.0,1,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+25.0,194.9,0,1,1.0,1,0.0,0.0,0.0,1,1,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+37.0,49.4,1,1,1.0,0,1.0,0.0,1.0,0,0,1,0.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+37.0,177.5,1,1,1.0,0,0.0,1.0,1.0,1,1,0,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+22.0,55.9,1,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+23.0,48.5,1,1,1.0,0,0.0,0.0,0.0,0,1,1,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+33.0,2.0,0,1,1.0,1,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+20.0,2.8,0,1,1.0,1,0.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+41.0,7.1,0,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+35.0,18.4,1,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+24.0,193.9,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+23.0,59.5,0,1,1.0,1,1.0,1.0,1.0,0,0,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+36.0,31.1,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Positive,South Africa,S+C+,1,1.0,1
+30.0,5.3,1,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+51.0,1.3,0,1,1.0,0,0.0,1.0,1.0,0,1,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+30.0,43.8,0,1,1.0,0,1.0,0.0,1.0,1,0,0,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+37.0,94.3,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+35.0,16.8,1,0,1.0,0,1.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+20.0,22.0,0,1,1.0,1,1.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+28.0,12.0,0,1,1.0,1,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+48.0,37.3,0,1,1.0,1,1.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+46.0,1.7,1,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+27.0,56.5,0,1,1.0,1,0.0,0.0,0.0,1,1,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+32.0,30.0,0,1,1.0,1,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+52.0,71.1,0,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+41.0,29.2,0,1,1.0,0,0.0,0.0,1.0,1,1,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+32.0,5.6,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+24.0,74.1,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Unknown,Positive,Vietnam,S+C+,1,1.0,1
+26.0,101.6,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Negative,Vietnam,S+C+,1,1.0,1
+36.0,55.3,0,1,1.0,0,0.0,0.0,0.0,0,1,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+29.0,27.7,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+22.0,14.2,0,1,1.0,1,0.0,0.0,0.0,1,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+18.0,26.6,0,1,1.0,1,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+28.0,22.7,0,1,1.0,1,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+28.0,15.4,0,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+19.0,84.4,0,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+27.0,22.0,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+45.0,70.8,0,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+20.0,17.1,0,1,1.0,0,1.0,1.0,1.0,1,0,1,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+73.0,64.5,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+23.0,8.0,1,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,Yes,No,Positive,South Africa,S+C+,1,1.0,1
+44.0,3.4,0,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Positive,South Africa,S+C+,1,1.0,1
+32.0,221.1,0,1,1.0,0,1.0,0.0,1.0,1,1,1,0.0,No,No,Positive,Vietnam,S+C+,1,1.0,1
+27.0,36.6,0,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+43.0,79.3,0,1,1.0,0,1.0,1.0,1.0,1,1,1,1.0,Yes,Yes,Positive,Vietnam,S+C+,1,1.0,1
+46.0,11.7,1,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+21.0,7.6,1,1,1.0,0,0.0,0.0,1.0,1,1,1,0.0,No,Yes,Negative,Vietnam,S+C+,1,1.0,1
+66.0,2.4,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+40.0,2.8,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+60.0,30.8,0,1,1.0,0,0.0,1.0,0.0,0,0,1,0.0,No,Unknown,Negative,Vietnam,S-C+,0,1.0,1
+48.0,0.6,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Unknown,Negative,Vietnam,S-C+,0,1.0,1
+18.0,0.5,1,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+55.0,28.8,0,1,1.0,0,0.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Negative,Vietnam,S+C+,1,1.0,1
+45.0,75.4,0,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,No,Unknown,Negative,Vietnam,S+C+,1,1.0,1
+42.0,3.5,0,1,1.0,0,1.0,1.0,0.0,1,1,1,0.0,No,Yes,Positive,South Africa,NonTB,0,0.0,0
+47.0,82.6,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,Yes,Positive,Vietnam,NonTB,0,1.0,0
+52.0,0.5,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+28.0,0.7,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+27.0,3.0,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+49.0,5.3,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+33.0,1.4,0,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+29.0,7.8,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+19.0,1.0,1,1,1.0,0,0.0,1.0,0.0,0,1,1,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+29.0,2.8,0,1,1.0,0,1.0,0.0,0.0,1,1,1,0.0,No,Unknown,Negative,Vietnam,NonTB,0,1.0,0
+24.0,1.4,1,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Unknown,Negative,Vietnam,S-C+,0,1.0,1
+58.0,5.0,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+46.0,21.8,0,1,1.0,0,0.0,0.0,1.0,0,0,1,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+74.0,1.7,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,S-C+,0,1.0,1
+46.0,0.4,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,S-C+,0,1.0,1
+32.0,0.7,1,1,0.0,0,0.0,0.0,1.0,0,0,0,1.0,No,Yes,Negative,Vietnam,NonTB,0,0.0,0
+44.0,2.2,0,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+52.0,0.6,1,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,No,Negative,Vietnam,S-C+,0,1.0,1
+27.0,19.3,0,1,1.0,0,1.0,1.0,1.0,1,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+30.0,18.7,0,1,1.0,0,1.0,0.0,1.0,1,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+48.0,11.2,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+51.0,375.9,0,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB,0,1.0,0
+51.0,383.7,0,1,1.0,0,0.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+23.0,0.2,1,1,1.0,0,1.0,0.0,0.0,0,0,0,0.0,No,Yes,Negative,Vietnam,NonTB,0,1.0,0
+47.0,0.7,0,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,No,Negative,Vietnam,S-C+,0,1.0,1
+23.0,1.0,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,No,Unknown,Negative,Vietnam,NonTB,0,1.0,0
+61.0,141.6,0,1,1.0,0,1.0,1.0,1.0,1,1,0,0.0,No,Yes,Negative,Vietnam,S-C+,0,1.0,1
+63.0,10.2,1,1,1.0,0,0.0,0.0,0.0,1,0,1,0.0,No,No,Negative,Vietnam,NonTB,0,1.0,0
+51.0,0.6,1,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Unknown,Negative,Vietnam,NonTB,0,1.0,0
+39.0,44.3,0,1,1.0,0,0.0,0.0,1.0,0,0,0,0.0,No,Yes,Positive,Vietnam,S+C+,1,1.0,1
+20.0,3.9,1,1,1.0,0,0.0,0.0,0.0,1,0,0,0.0,No,No,Negative,Vietnam,S+C+,1,1.0,1
+34.0,15.9,1,0,0.0,0,0.0,0.0,0.0,0,0,1,0.0,Yes,Yes,Positive,Peru,S-C+,0,,1
+39.0,56.4,0,1,1.0,1,1.0,1.0,1.0,1,1,1,0.0,Yes,Yes,Negative,South Africa,S+C+,1,1.0,1
+23.0,7.4,1,1,1.0,1,0.0,0.0,1.0,0,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,0.0,1
+32.0,3.6,1,1,1.0,0,0.0,0.0,0.0,0,0,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+25.0,46.1,1,1,1.0,0,1.0,0.0,0.0,0,1,1,0.0,No,Yes,Negative,Peru,S+C+,1,1.0,1
+18.0,51.0,1,1,1.0,0,1.0,1.0,1.0,1,1,1,0.0,No,Yes,Negative,South Africa,S+C+,1,1.0,1
+32.0,1.1,1,1,1.0,0,1.0,1.0,1.0,0,0,0,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+22.0,22.1,0,1,1.0,0,1.0,0.0,0.0,0,1,0,0.0,No,Yes,Negative,Vietnam,NonTB_NonLTBI,0,1.0,0
+27.0,16.4,0,1,1.0,0,0.0,0.0,1.0,1,0,0,0.0,Unknown,Yes,Negative,Peru,S-C+,0,,1
+20.0,70.2,1,1,1.0,0,0.0,0.0,1.0,1,0,1,0.0,No,No,Negative,Peru,S-C+,0,1.0,1
+46.0,72.2,0,1,1.0,0,1.0,1.0,0.0,1,1,1,1.0,No,Unknown,Negative,Peru,S-C+,0,1.0,1
+49.0,1.2,0,1,1.0,0,0.0,1.0,0.0,0,0,0,0.0,No,Yes,Negative,Peru,S-C+,0,1.0,1
+26.0,27.8,1,1,1.0,0,1.0,0.0,0.0,1,1,0,0.0,No,Yes,Negative,Peru,S+C+,1,,1

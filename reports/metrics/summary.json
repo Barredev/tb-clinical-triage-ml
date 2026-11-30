@@ -1,0 +1,69 @@
+{
+  "dataset": {
+    "source_doi": "10.1371/journal.pone.0254002",
+    "license": "CC BY 4.0",
+    "n_patients": 765,
+    "n_tb_positive": 391,
+    "n_tb_negative": 374,
+    "countries": {
+      "Vietnam": 267,
+      "Peru": 263,
+      "South Africa": 140,
+      "Cambodia": 48,
+      "Georgia": 47
+    },
+    "train_size": 612,
+    "test_size": 153
+  },
+  "selected_best_model": {
+    "name": "SVM_RBF",
+    "selection_criterion": "5-Fold Stratified Train CV ROC-AUC (no test peeking)",
+    "best_params": {
+      "C": 1.0,
+      "class_weight": null,
+      "gamma": 0.1
+    },
+    "train_cv_roc_auc": 0.851,
+    "holdout_default_050": {
+      "threshold": 0.5,
+      "roc_auc": 0.7768,
+      "pr_auc": 0.7424,
+      "accuracy": 0.7516,
+      "f1_score": 0.7467,
+      "sensitivity_recall": 0.7179,
+      "specificity": 0.7867,
+      "ppv_precision": 0.7778,
+      "npv": 0.7284,
+      "brier_score": 0.1907,
+      "tp": 56,
+      "fp": 16,
+      "tn": 59,
+      "fn": 22,
+      "n_samples": 153
+    },
+    "holdout_who_triage": {
+      "threshold": 0.26,
+      "roc_auc": 0.7768,
+      "pr_auc": 0.7424,
+      "accuracy": 0.6863,
+      "f1_score": 0.7419,
+      "sensitivity_recall": 0.8846,
+      "specificity": 0.48,
+      "ppv_precision": 0.6389,
+      "npv": 0.8,
+      "brier_score": 0.1907,
+      "tp": 69,
+      "fp": 39,
+      "tn": 36,
+      "fn": 9,
+      "n_samples": 153
+    },
+    "mean_loco_roc_auc": 0.7393
+  },
+  "mean_loco_roc_auc_by_model": {
+    "HistGradientBoosting": 0.7427,
+    "LogisticRegression": 0.7291,
+    "RandomForest": 0.7389,
+    "SVM_RBF": 0.7393
+  }
+}

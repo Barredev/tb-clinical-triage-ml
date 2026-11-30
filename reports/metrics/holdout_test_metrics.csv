@@ -1,0 +1,5 @@
+model,cv_roc_auc,threshold,roc_auc,pr_auc,accuracy,f1_score,sensitivity_recall,specificity,ppv_precision,npv,brier_score,tp,fp,tn,fn,n_samples,best_params
+HistGradientBoosting,0.8408,0.5,0.794,0.7524,0.7516,0.75,0.7308,0.7733,0.7703,0.7342,0.1891,57,17,58,21,153,"{""l2_regularization"": 2.0, ""learning_rate"": 0.05, ""max_depth"": 5, ""min_samples_leaf"": 15}"
+RandomForest,0.8449,0.5,0.7829,0.7349,0.7451,0.7347,0.6923,0.8,0.7826,0.7143,0.1909,54,15,60,24,153,"{""max_depth"": 6, ""max_features"": 0.5, ""min_samples_leaf"": 2, ""n_estimators"": 400}"
+SVM_RBF,0.851,0.5,0.7768,0.7424,0.7516,0.7467,0.7179,0.7867,0.7778,0.7284,0.1907,56,16,59,22,153,"{""C"": 1.0, ""class_weight"": null, ""gamma"": 0.1}"
+LogisticRegression,0.8344,0.5,0.7617,0.7308,0.732,0.7285,0.7051,0.76,0.7534,0.7125,0.1994,55,18,57,23,153,"{""C"": 0.1, ""class_weight"": ""balanced""}"

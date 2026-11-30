@@ -1,0 +1,21 @@
+model,held_out_country,n_patients,tb_prevalence,roc_auc,pr_auc,accuracy,sensitivity,specificity,brier_score
+HistGradientBoosting,Cambodia,48,0.625,0.6352,0.7625,0.5625,0.5667,0.5556,0.2753
+HistGradientBoosting,Georgia,47,0.6383,0.798,0.8818,0.7447,0.6667,0.8824,0.1987
+HistGradientBoosting,Peru,263,0.4753,0.8752,0.8838,0.7909,0.848,0.7391,0.1513
+HistGradientBoosting,South Africa,140,0.5,0.778,0.7415,0.6929,0.8857,0.5,0.2066
+HistGradientBoosting,Vietnam,267,0.5094,0.6272,0.6368,0.5918,0.5074,0.6794,0.2755
+LogisticRegression,Cambodia,48,0.625,0.5944,0.7175,0.5833,0.6333,0.5,0.2551
+LogisticRegression,Georgia,47,0.6383,0.7588,0.8483,0.7447,0.7,0.8235,0.198
+LogisticRegression,Peru,263,0.4753,0.8926,0.9028,0.8061,0.832,0.7826,0.1536
+LogisticRegression,South Africa,140,0.5,0.6998,0.6667,0.65,0.8,0.5,0.2281
+LogisticRegression,Vietnam,267,0.5094,0.6999,0.6991,0.6442,0.5515,0.7405,0.2403
+RandomForest,Cambodia,48,0.625,0.5852,0.728,0.5833,0.6333,0.5,0.2704
+RandomForest,Georgia,47,0.6383,0.7765,0.8705,0.766,0.7333,0.8235,0.198
+RandomForest,Peru,263,0.4753,0.9006,0.9078,0.7871,0.872,0.7101,0.1505
+RandomForest,South Africa,140,0.5,0.7806,0.7434,0.6929,0.8714,0.5143,0.2048
+RandomForest,Vietnam,267,0.5094,0.6517,0.6483,0.633,0.5368,0.7328,0.2521
+SVM_RBF,Cambodia,48,0.625,0.6,0.7275,0.5,0.5333,0.4444,0.2714
+SVM_RBF,Georgia,47,0.6383,0.7745,0.8684,0.7447,0.7333,0.7647,0.2012
+SVM_RBF,Peru,263,0.4753,0.8786,0.8876,0.7985,0.864,0.7391,0.1508
+SVM_RBF,South Africa,140,0.5,0.7596,0.7148,0.6714,0.8857,0.4571,0.218
+SVM_RBF,Vietnam,267,0.5094,0.6838,0.6789,0.6629,0.5809,0.7481,0.244

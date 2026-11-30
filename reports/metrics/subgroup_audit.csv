@@ -1,0 +1,13 @@
+subgroup_type,subgroup,n_samples,tb_cases,roc_auc,sensitivity,specificity,accuracy,operating_point
+TB Microbiology Subtype (Sensitivity Only),Smear+ Culture+ (S+C+),53,53,,0.7736,,0.7736,Default (0.50)
+TB Microbiology Subtype (Sensitivity Only),Smear- Culture+ (S-C+),25,25,,0.6,,0.6,Default (0.50)
+HIV Status,HIV Negative,113,56,0.7735,0.6786,0.807,0.7434,Default (0.50)
+HIV Status,HIV Positive,37,22,0.7727,0.8182,0.7333,0.7838,Default (0.50)
+Sex,Male,88,48,0.725,0.7917,0.675,0.7386,Default (0.50)
+Sex,Female,65,30,0.8276,0.6,0.9143,0.7692,Default (0.50)
+TB Microbiology Subtype (Sensitivity Only),Smear+ Culture+ (S+C+),53,53,,0.9057,,0.9057,WHO Triage (0.26)
+TB Microbiology Subtype (Sensitivity Only),Smear- Culture+ (S-C+),25,25,,0.84,,0.84,WHO Triage (0.26)
+HIV Status,HIV Negative,113,56,0.7735,0.875,0.4386,0.6549,WHO Triage (0.26)
+HIV Status,HIV Positive,37,22,0.7727,0.9091,0.6,0.7838,WHO Triage (0.26)
+Sex,Male,88,48,0.725,0.9167,0.375,0.6705,WHO Triage (0.26)
+Sex,Female,65,30,0.8276,0.8333,0.6,0.7077,WHO Triage (0.26)
